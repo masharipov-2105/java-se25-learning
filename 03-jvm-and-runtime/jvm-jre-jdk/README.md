@@ -11,3 +11,7 @@ The general workflow is as follows: first, a plain text file with the `.java` ex
 Then, the `javac` tool converts that text file into a `.class` file. After that, the `.class` file can be executed using the `java` tool.
 
 Simply put, the sequence `javac Main.java` followed by `java Main` covers the process of compiling and running a program.
+
+## First Java Program
+
+`Main.java` is our first Java program. It is the traditional "Hello World" program, which prints the text `Hello World!` to the console.
